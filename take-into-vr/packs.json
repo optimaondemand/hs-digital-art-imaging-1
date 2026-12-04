@@ -1,0 +1,423 @@
+{
+ "module": "Digital Art Imaging 1",
+ "note": "Every Artstor and public-domain artwork the course shows, by module. Logos, diagrams, NASA photos and CC-licensed photos are left out.",
+ "look": {
+  "accent": "#0E1C42",
+  "paper": "#F6F7FA",
+  "ink": "#0E1C42",
+  "muted": "#5d6883",
+  "font": "'Segoe UI', Arial, sans-serif"
+ },
+ "lessons": [
+  {
+   "page": "m3-week-01-lesson.html",
+   "heading": "Module 17",
+   "title": "Digital Art Imaging — Module 17: Intro to Digital Collage",
+   "folder": "Module 17 - Intro to Digital Collage",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 17: Intro to Digital Collage",
+     "folder": "Digital Art Imaging Module 17 Intro to D",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Oscar_Gustave_Rejlander__The_Two_Ways_of_Life__1857.jpg",
+       "label": "The Two Ways of Life",
+       "caption": "Oscar Gustav Rejlander (British, 1813–1875), The Two Ways of Life, 1857. Combination print from over 30 negatives. Public domain (published 1857). Source: Wikimedia Commons"
+      }
+     ]
+    },
+    {
+     "name": "Blend modes",
+     "folder": "Blend modes",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Henry_Peach_Robinson__Fading_Away__1858.jpg",
+       "label": "Fading Away",
+       "caption": "Henry Peach Robinson (British, 1830–1901), Fading Away, 1858. Combination photographic print from 5 negatives. Public domain (published 1858, before 1931). Source: Wikimedia Commons"
+      },
+      {
+       "type": "picture",
+       "img": "hoch-das-sternenfilet-1924.jpg",
+       "label": "Das Sternenfilet (The Star Net)",
+       "caption": "Hannah Höch, Das Sternenfilet (The Star Net), 1924. Collage. Kupferstichkabinett, Staatliche Museen zu Berlin. © Artists Rights Society (ARS), New York / VG Bild-Kunst, Bonn. Photo: bpk / Jörg P. Anders.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "hoch-friedenstaube.jpg",
+       "label": "Friedenstaube (Dove of Peace)",
+       "caption": "Hannah Höch, Friedenstaube (Dove of Peace). Collage and gouache. Kupferstichkabinett, Staatliche Museen zu Berlin. © Artists Rights Society (ARS), New York / VG Bild-Kunst, Bonn. Photo: bpk / Jörg P. Anders.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "schwitters-mz-316-ische-gelb-1921.jpg",
+       "label": "Mz 316 ische gelb (Mz 316 ische Yellow)",
+       "caption": "Kurt Schwitters, Mz 316 ische gelb (Mz 316 ische Yellow), 1921. Collage of printed and painted papers. Yale University Art Gallery, New Haven. © Artists Rights Society (ARS), New York / VG Bild-Kunst, Bonn.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m3-week-02-lesson.html",
+   "heading": "Module 18",
+   "title": "Digital Art Imaging — Module 18: Balance in Collage",
+   "folder": "Module 18 - Balance in Collage",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 18: Balance in Collage",
+     "folder": "Digital Art Imaging Module 18 Balance in",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "The_Great_Wave_off_Kanagawa.jpg",
+       "label": "The Great Wave off Kanagawa",
+       "caption": "Katsushika Hokusai, The Great Wave off Kanagawa, ca. 1831. Public domain (published before 1931). Wikimedia Commons"
+      },
+      {
+       "type": "picture",
+       "img": "Taj_Mahal-10.jpg",
+       "label": "Taj Mahal",
+       "caption": "David Castor, Taj Mahal, 2008. Photograph released into the public domain by the photographer. Source: Wikimedia Commons. Notice the mirrored domes and minarets, equal in size and value on both sides of the reflecting pool."
+      },
+      {
+       "type": "picture",
+       "img": "Dome_Main_Reading_Room_Library_of_Congress.JPG",
+       "label": "Photograph of the Library of Congress Thomas Jefferson Building dome",
+       "caption": "Photograph of the Library of Congress Thomas Jefferson Building dome, 2008. Public domain (photographer's own release). Source: Wikimedia Commons. The repeated, detailed ribs of the dome radiate outward from the center in even texture and spacing."
+      },
+      {
+       "type": "picture",
+       "img": "Adams_The_Tetons_and_the_Snake_River.jpg",
+       "label": "The Tetons and the Snake River",
+       "caption": "Ansel Adams, The Tetons and the Snake River, 1942. National Archives and Records Administration (US federal government work, public domain). Source: Wikimedia Commons. The river's curve on one side and the mountains' mass on the other are different shapes that still feel evenly weighted."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m3-week-03-lesson.html",
+   "heading": "Module 19",
+   "title": "Digital Art Imaging — Module 19: Surrealism Collage",
+   "folder": "Module 19 - Surrealism Collage",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 19: Surrealism Collage",
+     "folder": "Digital Art Imaging Module 19 Surrealism",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "John_Henry_Fuseli_-_The_Nightmare.JPG",
+       "label": "The Nightmare",
+       "caption": "Henry Fuseli (British-Swiss, 1741–1825), The Nightmare, 1781. Oil on canvas. Detroit Institute of Arts. Public domain (published 1781). Source: Wikimedia Commons"
+      },
+      {
+       "type": "picture",
+       "img": "Vanitas_still_life_with_books__a_globe__a_skull__a_violin_and_a_pocket_watch.jpg",
+       "label": "Vanitas Still Life with Books, a Globe, a Skull, a Violin, and a Pocket Watch",
+       "caption": "Anonymous (formerly attributed to a student of Jan Davidsz. de Heem, Dutch, 1606–1683/84), Vanitas Still Life with Books, a Globe, a Skull, a Violin, and a Pocket Watch, ca. 1650. Public domain (published before 1931). Source: Wikimedia Commons"
+      },
+      {
+       "type": "picture",
+       "img": "dali-persistence-of-memory-1931.jpg",
+       "label": "The Persistence of Memory",
+       "caption": "Salvador Dalí, The Persistence of Memory, 1931. Oil on canvas. The Museum of Modern Art, New York. © Artists Rights Society (ARS), New York / VEGAP, Madrid.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "magritte-personal-values-1952.jpg",
+       "label": "Les valeurs personnelles",
+       "caption": "René Magritte, Les valeurs personnelles (Personal Values), 1952. Oil on canvas. San Francisco Museum of Modern Art. © C. Herscovici / Artists Rights Society (ARS), New York.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "magritte-time-transfixed-1938.jpg",
+       "label": "Time Transfixed",
+       "caption": "René Magritte, Time Transfixed, 1938. Oil on canvas. The Art Institute of Chicago. © C. Herscovici / Artists Rights Society (ARS), New York. Photography © The Art Institute of Chicago.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m3-week-05-lesson.html",
+   "heading": "Module 21",
+   "title": "Digital Art Imaging — Module 21: Intro to Typography & Rhythm",
+   "folder": "Module 21 - Intro to Typography & Rhythm",
+   "activities": [
+    {
+     "name": "Sans-serif",
+     "folder": "Sans-serif",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "wpa-please-keep-the-park-clean-1938.jpg",
+       "label": "Please Keep the Park Clean",
+       "caption": "Clear hierarchy. One picture and one short message carry the whole sheet. Your eye knows exactly where to start. Federal Art Project, WPA, Please Keep the Park Clean, 1938. Library of Congress. Public domain. Source: Wikimedia Commons"
+      },
+      {
+       "type": "picture",
+       "img": "dunlap-broadside-1776.jpg",
+       "label": "Almost no hierarchy. Below the heading",
+       "caption": "Almost no hierarchy. Below the heading, every line is the same size and weight. It was printed to be read slowly, line by line. John Dunlap, first printing of the Declaration of Independence, 1776. U.S. National Archives. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m3-week-07-lesson.html",
+   "heading": "Module 23",
+   "title": "Digital Art Imaging — Module 23: Charles Demuth & Type in Art",
+   "folder": "Module 23 - Charles Demuth & Type in Art",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 23: Charles Demuth & Type in Art",
+     "folder": "Digital Art Imaging Module 23 Charles De",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "girolamo-dai-libri-initial-m-1501.jpg",
+       "label": "Manuscript Illumination with David in Prayer in an Initial M, from a Psalter",
+       "caption": "An illuminated initial: the letter M holds a small painting. Girolamo dai Libri (Italian, 1474–1555), Manuscript Illumination with David in Prayer in an Initial M, from a Psalter, 1501–2. Tempera, ink, and gold on parchment. The Metropolitan Museum of Art, New York. Public domain (Met Open Access, CC0)."
+      },
+      {
+       "type": "picture",
+       "img": "Charles_Demuth_-_The_Figure_5_in_Gold__1928_.jpg",
+       "label": "I Saw the Figure 5 in Gold",
+       "caption": "Charles Demuth (American, 1883–1935), I Saw the Figure 5 in Gold, 1928. Oil on cardboard. Metropolitan Museum of Art, New York, accession 49.59.1. Public domain (published before 1931; verified against the Met's own Open Access collection data). Source: Metropolitan Museum of Art / Wikimedia Commons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m3-week-08-lesson.html",
+   "heading": "Module 24",
+   "title": "Digital Art Imaging — Module 24: Typography Project",
+   "folder": "Module 24 - Typography Project",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 24: Typography Project",
+     "folder": "Digital Art Imaging Module 24 Typography",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "flagg-i-want-you-1917.jpg",
+       "label": "I Want You for U.S. Army",
+       "caption": "Anatomy of a finished poster. Your layout will not look exactly like this one; the four zones and their reading order are what stay constant. James Montgomery Flagg, I Want You for U.S. Army, 1917, lithograph poster. Library of Congress. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "Lautrec_moulin_rouge__la_goulue__poster__1891.jpg",
+       "label": "Moulin Rouge: La Goulue",
+       "caption": "Expressive type on a real poster: Henri de Toulouse-Lautrec, Moulin Rouge: La Goulue, 1891, color lithograph poster. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "scher-bring-in-da-noise-1995.jpg",
+       "label": "Bring in 'da Noise, Bring in 'da Funk",
+       "caption": "Paula Scher, Bring in 'da Noise, Bring in 'da Funk, 1995. Lithograph. The Museum of Modern Art, New York. © Paula Scher.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      },
+      {
+       "type": "picture",
+       "img": "bass-advise-and-consent-1962.jpg",
+       "label": "Advise and Consent",
+       "caption": "Saul Bass, Advise and Consent poster, 1962. San Francisco Museum of Modern Art.",
+       "credit": "Image: Artstor Digital Library (JSTOR), used under Optima's Artstor license."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-01-lesson.html",
+   "heading": "Module 25",
+   "title": "Digital Art Imaging — Module 25: Digital Drawing: Proportion & Form",
+   "folder": "Module 25 - Digital Drawing Proportion & Form",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 25: Digital Drawing: Proportion & Form",
+     "folder": "Digital Art Imaging Module 25 Digital Dr",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Leonardo_da_vinci_Study_on_the_proportions_of_head_and_eyes.jpg",
+       "label": "Study on the Proportions of the Head and Eyes",
+       "caption": "Leonardo da Vinci (Italian, 1452–1519), Study on the Proportions of the Head and Eyes, late 15th century. Pen and ink. Biblioteca Reale, Turin. Public domain. Source: commons.wikimedia.org"
+      },
+      {
+       "type": "picture",
+       "img": "Leonardo_da_vinci_Study_of_five_grotesque_heads.jpg",
+       "label": "Study of Five Grotesque Heads",
+       "caption": "Leonardo da Vinci, Study of Five Grotesque Heads, c. 1494. Pen and ink. Royal Library, Windsor Castle. Public domain. Source: commons.wikimedia.org"
+      },
+      {
+       "type": "picture",
+       "img": "aic-87d426ca.jpg",
+       "label": "Still Life with a Basket of Fruit and a Bunch of Asparagus",
+       "caption": "Louise Moillon (French, 1610–1696), Still Life with a Basket of Fruit and a Bunch of Asparagus, 1630. Oil on panel. Art Institute of Chicago. Public domain. Source: artic.edu/artworks/62450"
+      },
+      {
+       "type": "picture",
+       "img": "met-DP138743.jpg",
+       "label": "Gold stater",
+       "caption": "Gold stater, Greek, ca. 323/2–315 B.C. Gold. Metropolitan Museum of Art. Public domain. Source: metmuseum.org/art/collection/search/247144"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-02-lesson.html",
+   "heading": "Module 26",
+   "title": "Digital Art Imaging — Module 26: Mosaic Art",
+   "folder": "Module 26 - Mosaic Art",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 26: Mosaic Art",
+     "folder": "Digital Art Imaging Module 26 Mosaic Art",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "alexander-mosaic-detail.jpg",
+       "label": "A close-up of the Alexander Mosaic",
+       "caption": "A close-up of the Alexander Mosaic, shown whole later in this lesson. Each small square of stone is a separate \"tessera\"; together they form a face. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    },
+    {
+     "name": "Roman mosaics",
+     "folder": "Roman mosaics",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Alexander_the_Great_mosaic.jpg",
+       "label": "Alexander Mosaic",
+       "caption": "The Alexander Mosaic, a Roman floor mosaic from the House of the Faun, Pompeii, c. 100 B.C., after a Greek original. Naples National Archaeological Museum. Made of roughly 1.5 million tiny stone tesserae. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    },
+    {
+     "name": "Byzantine mosaics",
+     "folder": "Byzantine mosaics",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Deesis_mosaic_Hagia_Sophia.jpg",
+       "label": "Deesis",
+       "caption": "The Deesis mosaic, Hagia Sophia, Istanbul, 13th century A.D. Christ is flanked by the Virgin Mary and John the Baptist, built from tiny stone and gold-backed glass tesserae. Public domain. Source: Wikimedia Commons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-04-lesson.html",
+   "heading": "Module 28",
+   "title": "Digital Art Imaging — Module 28: Intro to Animation & Unity",
+   "folder": "Module 28 - Intro to Animation & Unity",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 28: Intro to Animation & Unity",
+     "folder": "Digital Art Imaging Module 28 Intro to A",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "met-DT10671.jpg",
+       "label": "Quilt",
+       "caption": "Quilt, Log Cabin pattern, Light and Dark variation, American, about 1865. Wool and cotton. Metropolitan Museum of Art. Public domain. Source: metmuseum.org/art/collection/search/13894"
+      },
+      {
+       "type": "picture",
+       "img": "met-DP171162.jpg",
+       "label": "Crazy Quilt",
+       "caption": "Crazy Quilt, American, about 1880–85. Cotton. Metropolitan Museum of Art. Public domain. Source: metmuseum.org/art/collection/search/19724"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-06-lesson.html",
+   "heading": "Module 30",
+   "title": "Digital Art Imaging — Module 30: Animation Studio: Refine, Critique, Finish",
+   "folder": "Module 30 - Animation Studio Refine, Critique, Finish",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 30: Animation Studio: Refine, Critique, Finish",
+     "folder": "Digital Art Imaging Module 30 Animation",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Muybridge_Buffalo_sequence.jpg",
+       "label": "Animal Locomotion",
+       "caption": "Eadweard Muybridge (British-American, 1830–1904), buffalo galloping, from Animal Locomotion, 1887. Public domain. Source: commons.wikimedia.org"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-07-lesson.html",
+   "heading": "Module 31",
+   "title": "Digital Art Imaging — Module 31: Final Project: Your Choice, Your Best Work",
+   "folder": "Module 31 - Final Project Your Choice, Your Best Work",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 31: Final Project: Your Choice, Your Best Work",
+     "folder": "Digital Art Imaging Module 31 Final Proj",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "WPA-Work-Pays-America-Poster.jpg",
+       "label": "Work Pays America! Prosperity",
+       "caption": "Typography Poster Type as image, hierarchy, layout Vera Bock, Work Pays America! Prosperity, WPA Federal Art Project, 1936–1941. Public domain (U.S. federal work). Source"
+      },
+      {
+       "type": "picture",
+       "img": "Albrecht_D_rer_-_Draughtsman_Drawing_a_Recumbent_Woman_-_WGA7261.jpg",
+       "label": "Draughtsman Drawing a Recumbent Woman",
+       "caption": "Drawing Perspective, mosaic, notan Albrecht Dürer, Draughtsman Drawing a Recumbent Woman, 1525. Woodcut. Public domain. Source"
+      },
+      {
+       "type": "picture",
+       "img": "The_Horse_in_Motion_high_res.jpg",
+       "label": "The Horse in Motion",
+       "caption": "Eadweard Muybridge, The Horse in Motion, 1878. Public domain. Source"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m4-week-08-lesson.html",
+   "heading": "Module 32",
+   "title": "Digital Art Imaging — Module 32: Building Your Final Portfolio",
+   "folder": "Module 32 - Building Your Final Portfolio",
+   "activities": [
+    {
+     "name": "Digital Art Imaging — Module 32: Building Your Final Portfolio",
+     "folder": "Digital Art Imaging Module 32 Building Y",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "Charles_Demuth_-_The_Figure_5_in_Gold__1928_.jpg",
+       "label": "The Bedroom",
+       "caption": "Each frame is the same size, each caption follows the same pattern, and the pieces are placed in a deliberate order, not dropped in randomly. Works shown: Vincent van Gogh, The Bedroom, 1889; Ansel Adams, The Tetons and the Snake River, 1942; Mary Georgiana Caroline, Lady Filmer, untitled album page, mid-1860s; Henri de Toulouse-Lautrec, Moulin Rouge: La Goulue, 1891; Albrecht Dürer, Draughtsman Drawing a Recumbent Woman, 1525; Charles Demuth, I Saw the Figure 5 in Gold, 1928. All public domain."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
