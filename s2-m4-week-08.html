@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Digital Art Imaging &mdash; Module 4, Week 8: Final Project: Your Choice, Your Best Work</title>
+<style>
+    body { margin: 0; padding: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f6fa; }
+    .canvas-frame { max-width: 1100px; margin: 0 auto; background: #ffffff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+
+    /* ===== WIDGET CSS — from optima-lesson-format/assets/lesson-interactive-template.html (byte-consistent) ===== */
+    .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+    .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+    .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+    .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+    .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+    .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+    .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+    .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+    .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+    .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+    .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+    .widget-feedback.show { display: block; }
+    .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+    .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+    .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+    .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+    .widget-reset:hover { background: #FDF3E3; }
+
+    /* ===== Art-course components (layered on the brand; teal/coral are activity accents only) ===== */
+    .art-fig { margin: 14px 0; text-align: center; }
+    .art-fig img { max-width: 100%; max-height: 720px; height: auto; border-radius: 6px; border: 1px solid #D0D9E8; }
+    .art-fig figcaption { font-size: 13px; color: #666; margin-top: 8px; line-height: 1.5; }
+    .art-fig figcaption a { color: #1B6A94; }
+    .el-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin: 16px 0; }
+    .el-card { border: 1px solid #D0D9E8; border-radius: 8px; overflow: hidden; }
+    .el-demo { height: 80px; display: flex; align-items: center; justify-content: center; }
+    .el-text { padding: 10px 13px; }
+    .el-text strong { color: #167567; display: block; margin-bottom: 3px; font-size: 16px; }
+    .el-text span { font-size: 14px; color: #1a2340; }
+    .callout { border-radius: 6px; padding: 14px 20px; margin: 16px 0; }
+    .callout .ck { font-size: 11px; margin-bottom: 8px; letter-spacing: 0.5px; }
+    .callout .cb { font-size: 16px; line-height: 1.6; color: #0E1C42; }
+    .c-help { background: #E8F6FB; border-left: 5px solid #2196D0; border-top: 3px solid #55C8E8; }
+    .c-help .ck { color: #1B6A94; }
+    .c-warn { background: #FDECEC; border-left: 5px solid #C0392B; border-top: 3px solid #E74C3C; }
+    .c-warn .ck { color: #8A1F16; }
+    .c-art { background: #E6F4F1; border-left: 5px solid #1B8A7A; }
+    .c-art .ck { color: #167567; }
+    .next-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
+    .next-item .num { min-width: 30px; height: 30px; border-radius: 50%; color: #fff; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .num.learn { background: #1B8A7A; }
+    .num.create { background: #D9583B; }
+    .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+    .vocab-card { background: #EEF1F8; border-radius: 6px; padding: 10px 13px; font-size: 14px; color: #1a2340; }
+    .vocab-card strong { color: #0E1C42; display: block; margin-bottom: 2px; }
+    details { background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 14px 0; }
+    details summary { font-size: 16px; color: #0E1C42; cursor: pointer; }
+    details .ac-body { font-size: 16px; color: #1a2340; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8; line-height: 1.6; }
+    /* Pixel vs. smooth concept visual */
+    .pix-wrap { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; justify-content: center; margin: 16px 0 6px; }
+    .pix-panel { text-align: center; }
+    .pix-label { font-size: 12px; color: #6b7a99; margin-top: 8px; }
+    .rvv { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0; }
+    .rvv > div { border: 1px solid #D0D9E8; border-radius: 8px; padding: 14px 16px; }
+    .rvv h4 { margin: 0 0 6px 0; font-size: 16px; }
+    .rvv p { margin: 0; font-size: 14px; color: #1a2340; line-height: 1.55; }
+    @media (max-width: 560px){ .rvv { grid-template-columns: 1fr; } }
+    /* Collage layer stack visual */
+    .stack-wrap { display: flex; align-items: center; justify-content: center; gap: 26px; margin: 16px 0 6px; flex-wrap: wrap; }
+    .stack { position: relative; width: 150px; height: 150px; }
+    .stack .layer { position: absolute; border-radius: 8px; border: 1px solid #D0D9E8; box-shadow: 0 3px 6px rgba(14,28,66,0.12); }
+    .stack .layer.l1 { width: 150px; height: 150px; top: 0; left: 0; background: #EEF1F8; z-index: 1; }
+    .stack .layer.l2 { width: 120px; height: 90px; top: 30px; left: 10px; background: #C9E6E0; z-index: 2; }
+    .stack .layer.l3 { width: 90px; height: 70px; top: 55px; left: 45px; background: #F4CFC1; z-index: 3; }
+    .stack .layer.l4 { width: 60px; height: 40px; top: 75px; left: 70px; background: #FFE6A8; z-index: 4; }
+    /* Blend mode demo: real CSS mix-blend-mode, same names Pixlr E uses */
+    .blend-wrap { display: flex; flex-wrap: wrap; gap: 22px; justify-content: center; margin: 16px 0 6px; }
+    .blend-panel { text-align: center; }
+    .blend-stage { width: 140px; height: 140px; border-radius: 8px; border: 1px solid #D0D9E8; background: #0e1c42; position: relative; overflow: hidden; isolation: isolate; }
+    .blend-stage .bcircle { position: absolute; width: 92px; height: 92px; border-radius: 50%; }
+    .blend-stage .b1 { background: #55C8E8; top: 18px; left: 14px; }
+    .blend-stage .b2 { background: #D9583B; top: 46px; left: 46px; }
+    .blend-stage.mode-multiply .b2 { mix-blend-mode: multiply; }
+    .blend-stage.mode-screen .b2 { mix-blend-mode: screen; }
+    .blend-label { font-size: 12px; color: #0e1c42; margin-top: 8px; font-weight: 600; }
+    .blend-sub { font-size: 11px; color: #6b7a99; }
+
+    /* Semester 2 revision: image rows and magnifier */
+    .fig-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 16px 0; align-items: start; }
+    .fig-row figure { margin: 0; }
+    .fig-row img { width: 100%; height: 210px; object-fit: contain; background: #EEF1F8; border: 1px solid #D0D9E8; border-radius: 6px; display: block; }
+    .fig-row .fl { font-size: 16px; color: #0E1C42; font-weight: 600; margin: 8px 0 4px; }
+    .fig-row figcaption { font-size: 13px; color: #666; line-height: 1.5; }
+    .fig-row figcaption a { color: #1B6A94; }
+    @media (max-width: 720px){ .fig-row { grid-template-columns: 1fr; } }
+    .zoomwrap { position: relative; display: inline-block; max-width: 100%; cursor: zoom-in; touch-action: pan-y; line-height: 0; }
+    .zoomlens { position: absolute; width: 190px; height: 190px; border-radius: 50%; border: 3px solid #0E1C42; box-shadow: 0 4px 14px rgba(14,28,66,0.35); background-repeat: no-repeat; background-color: #fff; pointer-events: none; display: none; }
+    .zoomhint { font-size: 13px; color: #1B6A94; margin-top: 6px; }
+    .glyph-key { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 22px; margin: 12px 0 6px; font-size: 15px; color: #1a2340; line-height: 1.5; }
+    @media (max-width: 560px){ .glyph-key { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<!-- ===== HEADER ===== -->
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">DIGITAL ART IMAGING</div>
+</div>
+
+<!-- ===== METADATA STRIP ===== -->
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;"><div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;"><div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Week</div><div style="font-size: 17px; color: #0e1c42;">Q4 · Module 4, Week 8</div><div style="font-size: 12px; color: #666;">Module 4: Drawing, Animation &amp; Final Portfolio</div></div><div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;"><div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Focus</div><div style="font-size: 17px; color: #0e1c42;">Final Project</div></div><div style="flex: 1; min-width: 140px; padding: 12px 16px; border-right: 1px solid #D0D9E8;"><div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">This Week’s Project</div><div style="font-size: 17px; color: #0e1c42;">Final Project</div></div><div style="flex: 1; min-width: 140px; padding: 12px 16px;"><div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Software</div><div style="font-size: 17px; color: #0e1c42;">Pixlr E (free, browser)</div></div></div>
+
+<!-- ===== BODY WRAPPER ===== -->
+<div style="padding: 24px 34px;">
+
+<!-- ═══ OPTIMA READ-ALOUD PLAYER ═══ -->
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+    <!-- Lavender title strip -->
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;"><div style="font-size: 11px; color: #0e1c42; margin-bottom: 6px;">MODULE 4 · WEEK 8</div><div style="font-size: 22px; color: #0e1c42; margin-bottom: 4px;">Final Project: Your Choice, Your Best Work</div><div style="font-size: 16px; color: #666;">Lesson + Project</div></div>
+<!-- Essential Question -->
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128214; ESSENTIAL QUESTION</div>
+<div style="font-size: 20px; color: #0e1c42; font-style: italic; margin-bottom: 10px;">What does it mean to make one piece of work that is truly your best, and to explain why it works?</div>
+<div style="font-size: 18px; color: #1a2340; line-height: 1.65;">This year you have worked in photo editing, collage, typography, drawing, mosaic, and animation, all inside Pixlr E. This week you choose one of those mediums and build one finished piece: the piece you want in your portfolio when this course ends. There is no new technique to learn. Your job is to use what you know on purpose, and to say clearly why you made the choices you did.</div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">👀 PART 1 · LOOK FIRST</div>
+<p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Look at the menu of what you have learned to make this year. For the final project you pick just one.</p>
+<div class="fig-row"><figure><img src="images/s2/adams-tetons-snake-river-1942.jpg" alt="A black-and-white photograph of a bright river curving through dark forest toward jagged, snowy mountains under a cloudy sky." /><div class="fl">Photo Edit</div><figcaption>Exposure, color, adjustments. Ansel Adams adjusted light and dark by hand in the darkroom. Ansel Adams (American, 1902–1984), The Tetons and the Snake River, 1942. Photograph made for the U.S. National Park Service. National Archives. Public domain (U.S. government work). Source: <a href="https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure><figure><img src="images/s2/filmer-album-page.jpg" alt="A painted drawing room with pink curtains, a blue carpet and a lit fireplace. Cut-out black-and-white photographs of men, women and children are pasted in as if they were standing and sitting in the room, and three oval portraits hang on the painted wall." /><div class="fl">Collage</div><figcaption>Layers, masks, blend modes, juxtaposition. Mary Georgiana Caroline, Lady Filmer (English, 1838–1903), page from the Filmer Album, mid-1860s. Watercolor and cut albumen photographs. Art Institute of Chicago. Public domain. Source: <a href="https://commons.wikimedia.org/wiki/File:Mary-georgiana-caroline-lady-filmer-untitled-loose-page-from-the-filmer-album-mid-1860s.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure><figure><img src="images/s2/toulouse-lautrec-moulin-rouge-1891.jpg" alt="A tall poster. MOULIN ROUGE is stacked three times at the top left sharing one giant red M, with CONCERT and BAL in dark letters on the right. Below, a dancer kicks in front of a dark crowd with a gray man in a tall hat close to the viewer." /><div class="fl">Typography Poster</div><figcaption>Hierarchy, font pairing, type as image. Henri de Toulouse-Lautrec (French, 1864–1901), Moulin Rouge: La Goulue, 1891. Color lithograph poster. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons.</figcaption></figure><figure><img src="images/s2/leonardo-proportions-head-eyes.jpg" alt="A pen drawing of a man’s head seen from the front, crossed by thin straight measuring lines, with a separate small eye and handwritten notes around it." /><div class="fl">Drawing</div><figcaption>Proportion, form, exaggeration, character. Leonardo da Vinci (Italian, 1452–1519), Study on the Proportions of the Head and Eyes, about 1488–89. Pen and ink. Biblioteca Reale, Turin. Public domain. Source: <a href="https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Study_on_the_proportions_of_head_and_eyes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure><figure><img src="images/s2/alexander-mosaic-detail.jpg" alt="A mosaic of Alexander the Great in armor with wide eyes and wind-blown hair, riding a brown horse. Some areas of stone are missing." /><div class="fl">Mosaic or Pixel Art</div><figcaption>Tiles, grids, limited palettes. The Alexander Mosaic (detail: Alexander on his horse Bucephalus), from the House of the Faun, Pompeii, about 100 BCE. Stone tesserae. National Archaeological Museum, Naples. Public domain. Source: Wikimedia Commons.</figcaption></figure><figure><img src="images/s2/muybridge-horse-in-motion-1878.jpg" alt="Twelve small photographs in three rows, each showing the same rider and horse at a different moment of a gallop, with the horse standing still in the last one." /><div class="fl">Animation</div><figcaption>Frames, unity, timing, loops. Eadweard Muybridge (British-American, 1830–1904), The Horse in Motion (“Sallie Gardner” at a gallop), 1878. Photographic sequence. Library of Congress. Public domain. Source: <a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure></div>
+<div class="optima-widget ow-reflect"><div class="widget-kicker">💭 QUICK CHECK-IN · NO WRONG ANSWER</div><div class="widget-question">Which medium are you leaning toward for your final project?</div><div class="widget-options"><button data-response="Photo editing rewards a good eye for adjustment and detail. If this is your strength, the final project is a chance to push your retouching and color work further.">Photo Edit</button><button data-response="Collage rewards deliberate arrangement and a willingness to combine unlike things on purpose. A collage final project can carry a real point of view.">Collage</button><button data-response="Typography is unforgiving about hierarchy and spacing, which makes it a strong place to show precise, intentional choices.">Typography Poster</button><button data-response="Drawing in Pixlr E asks for patience with tools that are less automatic than filters. A strong drawing final project shows real command of the tool.">Drawing</button><button data-response="Grid work rewards planning. With so few squares, every color and every tile is a choice you can explain.">Mosaic or Pixel Art</button><button data-response="Animation is the newest skill you have, so choosing it means stretching into something you have practiced the least. That is a legitimate reason to choose it.">Animation</button></div><div class="widget-feedback"></div><button class="widget-reset">Reset</button></div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">📚 PART 2 · THE PROJECT BRIEF</div>
+<ol style="font-size: 17px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0; padding-left: 24px;"><li><strong>Choose one medium:</strong> photo edit, collage, typography poster, drawing, mosaic or pixel art, or animation. Either play to a strength or stretch into a medium you found harder; both are good reasons. What matters is that you can explain your choice.</li><li><strong>Build one polished piece</strong> in Pixlr E (animation: Pixlr E frames assembled in a free GIF maker). This is your best use of a technique you already know.</li><li><strong>Write an artist statement</strong> (150–250 words) connecting your piece to at least two Elements of Art or Principles of Design you used on purpose. Explain the choice, not just the label. “I used color” is a label. “I used a narrow, cool color palette so the piece would feel calm even though the subject is busy” is a choice explained.</li></ol>
+<div class="callout c-art"><div class="ck">🎨 GIVE IT REAL TIME</div><div class="cb">A final piece rushed in one sitting looks rushed. Build it, step away, come back, and run the critique protocol on yourself. The extra pass is usually where the piece improves.</div></div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">🔍 PART 3 · SELF-ASSESSMENT BEFORE YOU SUBMIT</div>
+<p style="font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;">Your final project is graded on the same four criteria as every project this year. Ask yourself:</p>
+<ul style="font-size: 17px; color: #1a2340; line-height: 1.7; margin: 0 0 12px 0; padding-left: 24px;"><li><strong>Understanding of the tools:</strong> Did I use the tools of my medium correctly?</li><li><strong>Quality of choices:</strong> Can I point to at least two specific decisions and explain why I made them? An intentional choice is one you can defend; an accident is one you cannot.</li><li><strong>Craftsmanship:</strong> Is the piece finished, clean, and exported correctly?</li><li><strong>Intellectual honesty:</strong> Is this genuinely my work, signed and dated, and does my statement describe my own reasoning?</li></ul>
+<div class="optima-widget ow-select"><div class="widget-kicker">&#9889; TRY IT</div><div class="widget-question">Read each case, decide, then check your answer.</div><div class="widget-row" data-correct="c1" data-hint="Does it say why the artist used them? Try again."><div class="widget-row-prompt">An artist statement says: “I used color and shape in my piece.” Is this a strong artist statement?</div><div class="widget-options"><button data-choice="c0">Yes</button><button data-choice="c1" data-fb="Right. It labels the elements but does not explain any choice.">No</button></div></div><div class="widget-row" data-correct="c0" data-hint="Think about what you will need to write in your artist statement. Try again."><div class="widget-row-prompt">What separates an intentional choice from an accident?</div><div class="widget-options"><button data-choice="c0" data-fb="Right. If you can explain why you made it, it was a choice.">Whether the artist can explain and defend it</button><button data-choice="c1">Whether it looks nice</button></div></div><button class="widget-reset">Reset</button></div>
+<div class="callout c-warn"><div class="ck">⚠ WORTH KNOWING · AI AND YOUR FINAL PROJECT</div><div class="cb">An AI tool can help you brainstorm a subject before you start. It cannot make the decisions this project grades: which elements and principles you feature, how you arrange them, and why. Your artist statement has to describe your own reasoning about your own choices.</div></div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">📝 VOCABULARY</div>
+<div class="vocab-grid"><div class="vocab-card"><strong>Artist Statement</strong>A short written explanation connecting a finished piece to the artist’s specific choices.</div><div class="vocab-card"><strong>Intentional Choice</strong>A decision the artist can explain and defend.</div><div class="vocab-card"><strong>Medium</strong>The type of work chosen for a piece, such as collage, drawing, or animation.</div><div class="vocab-card"><strong>Elements of Art</strong>Line, shape, form, color, value, texture, space.</div><div class="vocab-card"><strong>Principles of Design</strong>Balance, contrast, emphasis, movement, pattern, rhythm, unity, proportion.</div><div class="vocab-card"><strong>Portfolio Piece</strong>A finished work chosen to represent an artist’s skill and voice.</div></div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #0E1C42; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">➡ WHAT YOU'LL DO NEXT (IN CANVAS)</div>
+<div class="next-item"><div class="num learn">1</div><div><div style="font-size: 18px; color: #0e1c42;"><strong>Assignment: Final Project Planning Scaffold · Week 8</strong></div><div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Answer five planning questions before you build. Completion grade.</div></div></div>
+<div class="next-item"><div class="num learn">2</div><div><div style="font-size: 18px; color: #0e1c42;"><strong>Quiz: Final Project Readiness · Week 8</strong></div><div style="font-size: 16px; color: #1a2340; line-height: 1.55;">8 questions on artist statements and self-assessment.</div></div></div>
+<div class="next-item"><div class="num create">3</div><div><div style="font-size: 18px; color: #0e1c42;"><strong>Final Project · Week 8</strong></div><div style="font-size: 16px; color: #1a2340; line-height: 1.55;">Your polished piece plus your artist statement.</div></div></div>
+</div>
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+<div style="font-size: 11px; color: #c7922c; margin-bottom: 12px;">&#128170; THE BIG IDEA</div>
+<p style="font-size: 18px; color: #1a2340; line-height: 1.65; margin: 0;">Nobody is assigning you a medium, a subject, or a set of steps this week. You are choosing all of it, and then standing behind that choice in writing. That is what it means to own a piece of work: not that it is perfect, but that you can say exactly why it is yours.</p>
+</div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;"><div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; DIGITAL ART IMAGING &middot; Quarter 4 &middot; Student Lesson Page</div><div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 4 &middot; Week 8 &middot; Final Project: Your Choice, Your Best Work</div><div style="font-size: 12px; color: rgba(255,255,255,0.65);">&copy; Optima Academy Online &middot; An Education Experience Company. Images are public domain; see each caption for its source.</div></div>
+
+</div>
+
+<!-- ===== WIDGET RUNTIME — from optima-lesson-format template. One delegated listener drives every engine. ===== -->
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right ? (sBtn.dataset.fb || row.dataset.fb || 'Right.') : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

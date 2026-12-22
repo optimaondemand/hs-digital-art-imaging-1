@@ -418,6 +418,520 @@
      ]
     }
    ]
+  },
+  {
+   "page": "s2-m3-week-01.html",
+   "heading": "Module 3 Week 1",
+   "title": "Intro to Digital Collage",
+   "folder": "Module 3 Week 1 - Intro to Digital Collage",
+   "activities": [
+    {
+     "name": "Intro to Digital Collage",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "filmer-album-page.jpg",
+       "label": "Lady Filmer",
+       "caption": "Mary Georgiana Caroline, Lady Filmer (English, 1838–1903), page from the Filmer Album, mid-1860s. Watercolor and cut albumen photographs. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "gris-breakfast-1914.jpg",
+       "label": "Breakfast",
+       "caption": "Juan Gris (Spanish, 1887–1927), Breakfast, 1914. Cut-and-pasted paper, crayon and oil on canvas. Museum of Modern Art, New York. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "schwitters-merz-drawing-47-1920.jpg",
+       "label": "Merz Drawing 47",
+       "caption": "Kurt Schwitters (German, 1887–1948), Merz Drawing 47, 1920. Collage of paper scraps. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-02.html",
+   "heading": "Module 3 Week 2",
+   "title": "Balance in Collage",
+   "folder": "Module 3 Week 2 - Balance in Collage",
+   "activities": [
+    {
+     "name": "Balance in Collage",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "taj-mahal.jpg",
+       "label": "Taj Mahal",
+       "caption": "Mirrored, formal, calm: the left half matches the right. Taj Mahal, Agra, India (completed 17th century). Photograph before 1920, Frank and Frances Carpenter Collection, Library of Congress. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "hokusai-great-wave.jpg",
+       "label": "The Great Wave",
+       "caption": "Different but balanced: the huge wave on the left is answered by small Mount Fuji and the boats. Katsushika Hokusai (Japanese, 1760–1849), Under the Wave off Kanagawa (The Great Wave), ca. 1830–32. Color woodblock print. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "library-of-congress-dome.jpg",
+       "label": "Main Reading Room dome",
+       "caption": "Arranged around a center point: every ring radiates from the middle. Interior of the Main Reading Room dome, Library of Congress Thomas Jefferson Building, Washington, D.C. (opened 1897). Photograph, Library of Congress Prints and Photographs Division. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "adams-tetons-snake-river-1942.jpg",
+       "label": "The Tetons and the Snake River",
+       "caption": "Ansel Adams (American, 1902–1984), The Tetons and the Snake River, 1942. Photograph made for the U.S. National Park Service. National Archives. Public domain (U.S. government work). Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-03.html",
+   "heading": "Module 3 Week 3",
+   "title": "Surrealism Collage",
+   "folder": "Module 3 Week 3 - Surrealism Collage",
+   "activities": [
+    {
+     "name": "Surrealism Collage",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "redon-eye-balloon-1882.jpg",
+       "label": "The Eye, Like a Strange Balloon",
+       "caption": "Odilon Redon (French, 1840–1916), The Eye, Like a Strange Balloon, Mounts Toward Infinity, plate 1 of To Edgar Poe, 1882. Lithograph. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "arcimboldo-vertumnus-1591.jpg",
+       "label": "Vertumnus",
+       "caption": "Giuseppe Arcimboldo (Italian, 1526–1593), Vertumnus (a portrait of Emperor Rudolf II), 1591. Oil on panel. Skokloster Castle, Sweden. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "claesz-vanitas.jpg",
+       "label": "Vanitas with Skull, Book and Lute",
+       "caption": "Pieter Claesz (Dutch, about 1597–1660), Vanitas with Skull, Book and Lute, 1600s. Oil on panel. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-04.html",
+   "heading": "Module 3 Week 4",
+   "title": "Collage Studio",
+   "folder": "Module 3 Week 4 - Collage Studio",
+   "activities": [
+    {
+     "name": "Collage Studio",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "madame-b-album-butterfly.jpg",
+       "label": "The Madame B Album",
+       "caption": "Attributed to Marie-Blanche Hennelle Fournier (French), page from The Madame B Album, 1870s. Watercolor and cut photographs. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-05.html",
+   "heading": "Module 3 Week 5",
+   "title": "Intro to Typography & Rhythm",
+   "folder": "Module 3 Week 5 - Intro to Typography & Rhythm",
+   "activities": [
+    {
+     "name": "Intro to Typography & Rhythm",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "caslon-specimen-1734.jpg",
+       "label": "A Specimen",
+       "caption": "William Caslon (English, 1692–1766), A Specimen [of printing types], about 1734. Letterpress broadsheet. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "wpa-water-colors-prints-dates.jpg",
+       "label": "WATER COLORS and PRINTS",
+       "caption": "WPA Federal Art Project, poster for an exhibition of watercolors and prints, Federal Art Gallery, between 1936 and 1938. Silkscreen. Library of Congress, Work Projects Administration Poster Collection. Public domain. First: WATER COLORS and PRINTS, huge and dark. Second: the dates, large and set apart. Last: the gallery name and address, smallest. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "wpa-general-exhibition-1936.jpg",
+       "label": "General Exhibition",
+       "caption": "WPA Federal Art Project, poster for a General Exhibition, 50 Beacon St., Boston, 1936. Silkscreen. Library of Congress, Work Projects Administration Poster Collection. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-06.html",
+   "heading": "Module 3 Week 6",
+   "title": "Expressive Type & Font Pairing",
+   "folder": "Module 3 Week 6 - Expressive Type & Font Pairing",
+   "activities": [
+    {
+     "name": "Expressive Type & Font Pairing",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "toulouse-lautrec-moulin-rouge-1891.jpg",
+       "label": "Moulin Rouge: La Goulue",
+       "caption": "Henri de Toulouse-Lautrec (French, 1864–1901), Moulin Rouge: La Goulue, 1891. Color lithograph poster. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "wpa-water-colors-tilted-1936.jpg",
+       "label": "Water Colors and Prints",
+       "caption": "WPA Federal Art Project, poster for a Water Colors and Prints exhibition, Federal Art Gallery, 1936. Silkscreen. Library of Congress, Work Projects Administration Poster Collection. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-07.html",
+   "heading": "Module 3 Week 7",
+   "title": "Type + Image: Words Inside Pictures",
+   "folder": "Module 3 Week 7 - Type + Image Words Inside Pictures",
+   "activities": [
+    {
+     "name": "Type + Image: Words Inside Pictures",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "vanderbilt-cup-car-5-1908.jpg",
+       "label": "1908 Vanderbilt Cup race",
+       "caption": "Bain News Service, 1908 Vanderbilt Cup race, car no. 5, driver Wilhelm (Karl Klaus) Lüttgen, 1908. Glass negative. Library of Congress. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "demuth-figure-5-in-gold-1928.jpg",
+       "label": "I Saw the Figure 5 in Gold",
+       "caption": "Charles Demuth (American, 1883–1935), I Saw the Figure 5 in Gold, 1928. Oil, graphite, ink and gold leaf on paperboard. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "book-of-kells-chi-rho.jpg",
+       "label": "The Chi Rho page",
+       "caption": "The Chi Rho page (folio 34r), Book of Kells, about 800 CE. Ink and pigments on vellum. Trinity College Library, Dublin. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "schwitters-oval-merz-1920.jpg",
+       "label": "Oval Merz Picture",
+       "caption": "Kurt Schwitters (German, 1887–1948), Untitled (Oval Merz Picture), 1920. Collage. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-08.html",
+   "heading": "Module 3 Week 8",
+   "title": "Capstone: Collage + Type Poster",
+   "folder": "Module 3 Week 8 - Capstone Collage + Type Poster",
+   "activities": [
+    {
+     "name": "Capstone: Collage + Type Poster",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "wpa-wee-willie-winkie-1940.jpg",
+       "label": "Wee Willie Winkie",
+       "caption": "WPA poster, “Wee Willie Winkie runs through the town… to count the many children reading library books,” 1940. Silkscreen. Library of Congress, Work Projects Administration Poster Collection. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "wpa-exhibition-of-posters.jpg",
+       "label": "Exhibition of Posters",
+       "caption": "WPA Federal Art Project, poster for an Exhibition of Posters, between 1936 and 1941. Silkscreen. Library of Congress, Work Projects Administration Poster Collection. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-01.html",
+   "heading": "Module 4 Week 1",
+   "title": "Digital Drawing: Proportion & Form",
+   "folder": "Module 4 Week 1 - Digital Drawing Proportion & Form",
+   "activities": [
+    {
+     "name": "Digital Drawing: Proportion & Form",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "leonardo-proportions-head-eyes.jpg",
+       "label": "Study on the Proportions of the Head and Eyes",
+       "caption": "Leonardo da Vinci (Italian, 1452–1519), Study on the Proportions of the Head and Eyes, about 1488–89. Pen and ink. Biblioteca Reale, Turin. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "moillon-basket-of-fruit-1630.jpg",
+       "label": "Still Life with a Basket of Fruit",
+       "caption": "Louise Moillon (French, 1610–1696), Still Life with a Basket of Fruit and a Bunch of Asparagus, 1630. Oil on panel. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-02.html",
+   "heading": "Module 4 Week 2",
+   "title": "Exaggeration & Character Design",
+   "folder": "Module 4 Week 2 - Exaggeration & Character Design",
+   "activities": [
+    {
+     "name": "Exaggeration & Character Design",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "leonardo-five-grotesque-heads.jpg",
+       "label": "Five Grotesque Heads",
+       "caption": "Leonardo da Vinci (Italian, 1452–1519), Five Grotesque Heads, about 1494. Pen and ink. Royal Collection, Windsor. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "daumier-robert-macaire-1838.jpg",
+       "label": "Robert Macaire, Shareholder",
+       "caption": "Honoré Daumier (French, 1808–1879), Robert Macaire, Shareholder, from the Caricaturana series, 1838. Lithograph. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "daumier-fantastic-painter-1865.jpg",
+       "label": "A Fantastic Painter",
+       "caption": "Honoré Daumier (French, 1808–1879), A Fantastic Painter, published in Le Charivari, May 11, 1865. Lithograph. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-03.html",
+   "heading": "Module 4 Week 3",
+   "title": "Mosaic Art",
+   "folder": "Module 4 Week 3 - Mosaic Art",
+   "activities": [
+    {
+     "name": "Mosaic Art",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "alexander-mosaic-detail.jpg",
+       "label": "The Alexander Mosaic",
+       "caption": "The Alexander Mosaic (detail: Alexander on his horse Bucephalus), from the House of the Faun, Pompeii, about 100 BCE. Stone tesserae. National Archaeological Museum, Naples. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "justinian-san-vitale.jpg",
+       "label": "Emperor Justinian and his court",
+       "caption": "Emperor Justinian and his court, Basilica of San Vitale, Ravenna, Italy, about 547 CE. Glass and stone tesserae. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "deesis-hagia-sophia.jpg",
+       "label": "The Deësis mosaic",
+       "caption": "The Deësis mosaic, Hagia Sophia, Istanbul, 13th century. Glass and stone tesserae with gold-backed glass. Photograph released into the public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-04.html",
+   "heading": "Module 4 Week 4",
+   "title": "Intro to Animation: Frames & Unity",
+   "folder": "Module 4 Week 4 - Intro to Animation Frames & Unity",
+   "activities": [
+    {
+     "name": "Intro to Animation: Frames & Unity",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "muybridge-horse-in-motion-1878.jpg",
+       "label": "The Horse in Motion",
+       "caption": "Eadweard Muybridge (British-American, 1830–1904), The Horse in Motion (“Sallie Gardner” at a gallop), 1878. Photographic sequence. Library of Congress. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "stampfer-stroboscopic-disc-1833.gif",
+       "label": "Stroboscopic Disc No. X",
+       "caption": "Simon Stampfer (Austrian, 1790–1864), Stroboscopic Disc No. X, 1833. Hand-colored print on card. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-05.html",
+   "heading": "Module 4 Week 5",
+   "title": "Timing & the Loop",
+   "folder": "Module 4 Week 5 - Timing & the Loop",
+   "activities": [
+    {
+     "name": "Timing & the Loop",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "zoetrope-dog-catching-ball.jpg",
+       "label": "Dog Catching a Ball",
+       "caption": "Zoetrope strip, Dog Catching a Ball, about 1860. Printed paper. Cooper Hewitt, Smithsonian Design Museum. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "mccay-gertie-drawings-1914.jpg",
+       "label": "Gertie the Dinosaur",
+       "caption": "Winsor McCay (American, 1867–1934), two original drawings for Gertie the Dinosaur, 1914. Ink on rice paper. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "muybridge-buffalo-galloping-1887.jpg",
+       "label": "Buffalo Galloping",
+       "caption": "Eadweard Muybridge, Buffalo Galloping, from Animal Locomotion, 1887. Collotype. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-06.html",
+   "heading": "Module 4 Week 6",
+   "title": "Pixel Art & Sprites",
+   "folder": "Module 4 Week 6 - Pixel Art & Sprites",
+   "activities": [
+    {
+     "name": "Pixel Art & Sprites",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cassady-sampler-1814.jpg",
+       "label": "Catherine Cassady",
+       "caption": "Catherine Cassady (American), Embroidered Sampler, 1814. Silk thread on linen. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "rogers-sampler.jpg",
+       "label": "Jane Rogers",
+       "caption": "Jane Rogers, Embroidered Sampler, about 1800–1830. Silk thread on linen. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-07.html",
+   "heading": "Module 4 Week 7",
+   "title": "Critique & Revision",
+   "folder": "Module 4 Week 7 - Critique & Revision",
+   "activities": [
+    {
+     "name": "Critique & Revision",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "seurat-grande-jatte-study-1884.jpg",
+       "label": "Study for “A Sunday on La Grande Jatte,” 1884",
+       "caption": "Georges Seurat (French, 1859–1891), Study for “A Sunday on La Grande Jatte,” 1884. Oil on canvas. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "seurat-grande-jatte-1884-86.jpg",
+       "label": "A Sunday on La Grande Jatte",
+       "caption": "Georges Seurat (French, 1859–1891), A Sunday on La Grande Jatte — 1884, painted 1884–86. Oil on canvas. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-08.html",
+   "heading": "Module 4 Week 8",
+   "title": "Final Project: Your Choice, Your Best Work",
+   "folder": "Module 4 Week 8 - Final Project Your Choice, Your Best Work",
+   "activities": [
+    {
+     "name": "Final Project: Your Choice, Your Best Work",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "adams-tetons-snake-river-1942.jpg",
+       "label": "The Tetons and the Snake River",
+       "caption": "Exposure, color, adjustments. Ansel Adams adjusted light and dark by hand in the darkroom. Ansel Adams (American, 1902–1984), The Tetons and the Snake River, 1942. Photograph made for the U.S. National Park Service. National Archives. Public domain (U.S. government work). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "filmer-album-page.jpg",
+       "label": "Lady Filmer",
+       "caption": "Layers, masks, blend modes, juxtaposition. Mary Georgiana Caroline, Lady Filmer (English, 1838–1903), page from the Filmer Album, mid-1860s. Watercolor and cut albumen photographs. Art Institute of Chicago. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "toulouse-lautrec-moulin-rouge-1891.jpg",
+       "label": "Moulin Rouge: La Goulue",
+       "caption": "Hierarchy, font pairing, type as image. Henri de Toulouse-Lautrec (French, 1864–1901), Moulin Rouge: La Goulue, 1891. Color lithograph poster. The Metropolitan Museum of Art. Public domain (CC0). Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "leonardo-proportions-head-eyes.jpg",
+       "label": "Study on the Proportions of the Head and Eyes",
+       "caption": "Proportion, form, exaggeration, character. Leonardo da Vinci (Italian, 1452–1519), Study on the Proportions of the Head and Eyes, about 1488–89. Pen and ink. Biblioteca Reale, Turin. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "alexander-mosaic-detail.jpg",
+       "label": "The Alexander Mosaic",
+       "caption": "Tiles, grids, limited palettes. The Alexander Mosaic (detail: Alexander on his horse Bucephalus), from the House of the Faun, Pompeii, about 100 BCE. Stone tesserae. National Archaeological Museum, Naples. Public domain. Source: Wikimedia Commons."
+      },
+      {
+       "type": "picture",
+       "img": "muybridge-horse-in-motion-1878.jpg",
+       "label": "The Horse in Motion",
+       "caption": "Frames, unity, timing, loops. Eadweard Muybridge (British-American, 1830–1904), The Horse in Motion (“Sallie Gardner” at a gallop), 1878. Photographic sequence. Library of Congress. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-09.html",
+   "heading": "Module 4 Week 9",
+   "title": "Building Your Final Portfolio",
+   "folder": "Module 4 Week 9 - Building Your Final Portfolio",
+   "activities": [
+    {
+     "name": "Building Your Final Portfolio",
+     "folder": "Artworks",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "van-haecht-gallery-1628.jpg",
+       "label": "The Gallery of Cornelis van der Geest",
+       "caption": "Willem van Haecht (Flemish, 1593–1637), The Gallery of Cornelis van der Geest, 1628. Oil on panel. Rubens House, Antwerp. Public domain. Source: Wikimedia Commons."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

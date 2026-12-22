@@ -1,7 +1,7 @@
 {
  "version": 1,
  "module": "Digital Art Imaging 1",
- "made": "2026-12-04",
+ "made": "2026-12-22",
  "lessons": [
   {
    "page": "m3-week-01-lesson.html",
@@ -396,6 +396,532 @@
      "activity": "Digital Art Imaging — Module 32: Building Your Final Portfolio",
      "label": "The Bedroom",
      "bytes": 240107
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-01.html",
+   "heading": "Module 3 Week 1",
+   "title": "Intro to Digital Collage",
+   "folder": "Module 3 Week 1 - Intro to Digital Collage",
+   "combined": {
+    "path": "Module 3 Week 1 - Intro to Digital Collage/Module 3 Week 1 - all cards.pdf",
+    "bytes": 551860
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 1 - Intro to Digital Collage/Artworks/01 - Lady Filmer.pdf",
+     "thumb": "thumbs/Module 3 Week 1 - Intro to Digital Collage/Artworks/01 - Lady Filmer.jpg",
+     "activity": "Intro to Digital Collage",
+     "label": "Lady Filmer",
+     "bytes": 113486
+    },
+    {
+     "path": "Module 3 Week 1 - Intro to Digital Collage/Artworks/02 - Breakfast.pdf",
+     "thumb": "thumbs/Module 3 Week 1 - Intro to Digital Collage/Artworks/02 - Breakfast.jpg",
+     "activity": "Intro to Digital Collage",
+     "label": "Breakfast",
+     "bytes": 77580
+    },
+    {
+     "path": "Module 3 Week 1 - Intro to Digital Collage/Artworks/03 - Merz Drawing 47.pdf",
+     "thumb": "thumbs/Module 3 Week 1 - Intro to Digital Collage/Artworks/03 - Merz Drawing 47.jpg",
+     "activity": "Intro to Digital Collage",
+     "label": "Merz Drawing 47",
+     "bytes": 393029
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-02.html",
+   "heading": "Module 3 Week 2",
+   "title": "Balance in Collage",
+   "folder": "Module 3 Week 2 - Balance in Collage",
+   "combined": {
+    "path": "Module 3 Week 2 - Balance in Collage/Module 3 Week 2 - all cards.pdf",
+    "bytes": 1633139
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 2 - Balance in Collage/Artworks/01 - Taj Mahal.pdf",
+     "thumb": "thumbs/Module 3 Week 2 - Balance in Collage/Artworks/01 - Taj Mahal.jpg",
+     "activity": "Balance in Collage",
+     "label": "Taj Mahal",
+     "bytes": 264612
+    },
+    {
+     "path": "Module 3 Week 2 - Balance in Collage/Artworks/02 - The Great Wave.pdf",
+     "thumb": "thumbs/Module 3 Week 2 - Balance in Collage/Artworks/02 - The Great Wave.jpg",
+     "activity": "Balance in Collage",
+     "label": "The Great Wave",
+     "bytes": 463658
+    },
+    {
+     "path": "Module 3 Week 2 - Balance in Collage/Artworks/03 - Main Reading Room dome.pdf",
+     "thumb": "thumbs/Module 3 Week 2 - Balance in Collage/Artworks/03 - Main Reading Room dome.jpg",
+     "activity": "Balance in Collage",
+     "label": "Main Reading Room dome",
+     "bytes": 636154
+    },
+    {
+     "path": "Module 3 Week 2 - Balance in Collage/Artworks/04 - The Tetons and the Snake River.pdf",
+     "thumb": "thumbs/Module 3 Week 2 - Balance in Collage/Artworks/04 - The Tetons and the Snake River.jpg",
+     "activity": "Balance in Collage",
+     "label": "The Tetons and the Snake River",
+     "bytes": 316439
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-03.html",
+   "heading": "Module 3 Week 3",
+   "title": "Surrealism Collage",
+   "folder": "Module 3 Week 3 - Surrealism Collage",
+   "combined": {
+    "path": "Module 3 Week 3 - Surrealism Collage/Module 3 Week 3 - all cards.pdf",
+    "bytes": 1970183
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 3 - Surrealism Collage/Artworks/01 - The Eye, Like a Strange Balloon.pdf",
+     "thumb": "thumbs/Module 3 Week 3 - Surrealism Collage/Artworks/01 - The Eye, Like a Strange Balloon.jpg",
+     "activity": "Surrealism Collage",
+     "label": "The Eye, Like a Strange Balloon",
+     "bytes": 1090974
+    },
+    {
+     "path": "Module 3 Week 3 - Surrealism Collage/Artworks/02 - Vertumnus.pdf",
+     "thumb": "thumbs/Module 3 Week 3 - Surrealism Collage/Artworks/02 - Vertumnus.jpg",
+     "activity": "Surrealism Collage",
+     "label": "Vertumnus",
+     "bytes": 707292
+    },
+    {
+     "path": "Module 3 Week 3 - Surrealism Collage/Artworks/03 - Vanitas with Skull, Book and Lute.pdf",
+     "thumb": "thumbs/Module 3 Week 3 - Surrealism Collage/Artworks/03 - Vanitas with Skull, Book and Lute.jpg",
+     "activity": "Surrealism Collage",
+     "label": "Vanitas with Skull, Book and Lute",
+     "bytes": 203424
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-04.html",
+   "heading": "Module 3 Week 4",
+   "title": "Collage Studio",
+   "folder": "Module 3 Week 4 - Collage Studio",
+   "combined": {
+    "path": "Module 3 Week 4 - Collage Studio/Module 3 Week 4 - all cards.pdf",
+    "bytes": 131260
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 4 - Collage Studio/Artworks/01 - The Madame B Album.pdf",
+     "thumb": "thumbs/Module 3 Week 4 - Collage Studio/Artworks/01 - The Madame B Album.jpg",
+     "activity": "Collage Studio",
+     "label": "The Madame B Album",
+     "bytes": 131260
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-05.html",
+   "heading": "Module 3 Week 5",
+   "title": "Intro to Typography & Rhythm",
+   "folder": "Module 3 Week 5 - Intro to Typography & Rhythm",
+   "combined": {
+    "path": "Module 3 Week 5 - Intro to Typography & Rhythm/Module 3 Week 5 - all cards.pdf",
+    "bytes": 1742949
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/01 - A Specimen.pdf",
+     "thumb": "thumbs/Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/01 - A Specimen.jpg",
+     "activity": "Intro to Typography & Rhythm",
+     "label": "A Specimen",
+     "bytes": 1007156
+    },
+    {
+     "path": "Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/02 - WATER COLORS and PRINTS.pdf",
+     "thumb": "thumbs/Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/02 - WATER COLORS and PRINTS.jpg",
+     "activity": "Intro to Typography & Rhythm",
+     "label": "WATER COLORS and PRINTS",
+     "bytes": 459901
+    },
+    {
+     "path": "Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/03 - General Exhibition.pdf",
+     "thumb": "thumbs/Module 3 Week 5 - Intro to Typography & Rhythm/Artworks/03 - General Exhibition.jpg",
+     "activity": "Intro to Typography & Rhythm",
+     "label": "General Exhibition",
+     "bytes": 308475
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-06.html",
+   "heading": "Module 3 Week 6",
+   "title": "Expressive Type & Font Pairing",
+   "folder": "Module 3 Week 6 - Expressive Type & Font Pairing",
+   "combined": {
+    "path": "Module 3 Week 6 - Expressive Type & Font Pairing/Module 3 Week 6 - all cards.pdf",
+    "bytes": 1251172
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 6 - Expressive Type & Font Pairing/Artworks/01 - Moulin Rouge La Goulue.pdf",
+     "thumb": "thumbs/Module 3 Week 6 - Expressive Type & Font Pairing/Artworks/01 - Moulin Rouge La Goulue.jpg",
+     "activity": "Expressive Type & Font Pairing",
+     "label": "Moulin Rouge: La Goulue",
+     "bytes": 926298
+    },
+    {
+     "path": "Module 3 Week 6 - Expressive Type & Font Pairing/Artworks/02 - Water Colors and Prints.pdf",
+     "thumb": "thumbs/Module 3 Week 6 - Expressive Type & Font Pairing/Artworks/02 - Water Colors and Prints.jpg",
+     "activity": "Expressive Type & Font Pairing",
+     "label": "Water Colors and Prints",
+     "bytes": 341141
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-07.html",
+   "heading": "Module 3 Week 7",
+   "title": "Type + Image: Words Inside Pictures",
+   "folder": "Module 3 Week 7 - Type + Image Words Inside Pictures",
+   "combined": {
+    "path": "Module 3 Week 7 - Type + Image Words Inside Pictures/Module 3 Week 7 - all cards.pdf",
+    "bytes": 1394082
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/01 - 1908 Vanderbilt Cup race.pdf",
+     "thumb": "thumbs/Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/01 - 1908 Vanderbilt Cup race.jpg",
+     "activity": "Type + Image: Words Inside Pictures",
+     "label": "1908 Vanderbilt Cup race",
+     "bytes": 257523
+    },
+    {
+     "path": "Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/02 - I Saw the Figure 5 in Gold.pdf",
+     "thumb": "thumbs/Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/02 - I Saw the Figure 5 in Gold.jpg",
+     "activity": "Type + Image: Words Inside Pictures",
+     "label": "I Saw the Figure 5 in Gold",
+     "bytes": 422678
+    },
+    {
+     "path": "Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/03 - The Chi Rho page.pdf",
+     "thumb": "thumbs/Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/03 - The Chi Rho page.jpg",
+     "activity": "Type + Image: Words Inside Pictures",
+     "label": "The Chi Rho page",
+     "bytes": 496614
+    },
+    {
+     "path": "Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/04 - Oval Merz Picture.pdf",
+     "thumb": "thumbs/Module 3 Week 7 - Type + Image Words Inside Pictures/Artworks/04 - Oval Merz Picture.jpg",
+     "activity": "Type + Image: Words Inside Pictures",
+     "label": "Oval Merz Picture",
+     "bytes": 266237
+    }
+   ]
+  },
+  {
+   "page": "s2-m3-week-08.html",
+   "heading": "Module 3 Week 8",
+   "title": "Capstone: Collage + Type Poster",
+   "folder": "Module 3 Week 8 - Capstone Collage + Type Poster",
+   "combined": {
+    "path": "Module 3 Week 8 - Capstone Collage + Type Poster/Module 3 Week 8 - all cards.pdf",
+    "bytes": 778201
+   },
+   "files": [
+    {
+     "path": "Module 3 Week 8 - Capstone Collage + Type Poster/Artworks/01 - Wee Willie Winkie.pdf",
+     "thumb": "thumbs/Module 3 Week 8 - Capstone Collage + Type Poster/Artworks/01 - Wee Willie Winkie.jpg",
+     "activity": "Capstone: Collage + Type Poster",
+     "label": "Wee Willie Winkie",
+     "bytes": 476226
+    },
+    {
+     "path": "Module 3 Week 8 - Capstone Collage + Type Poster/Artworks/02 - Exhibition of Posters.pdf",
+     "thumb": "thumbs/Module 3 Week 8 - Capstone Collage + Type Poster/Artworks/02 - Exhibition of Posters.jpg",
+     "activity": "Capstone: Collage + Type Poster",
+     "label": "Exhibition of Posters",
+     "bytes": 317791
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-01.html",
+   "heading": "Module 4 Week 1",
+   "title": "Digital Drawing: Proportion & Form",
+   "folder": "Module 4 Week 1 - Digital Drawing Proportion & Form",
+   "combined": {
+    "path": "Module 4 Week 1 - Digital Drawing Proportion & Form/Module 4 Week 1 - all cards.pdf",
+    "bytes": 405589
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 1 - Digital Drawing Proportion & Form/Artworks/01 - Study on the Proportions of the Head and Eyes.pdf",
+     "thumb": "thumbs/Module 4 Week 1 - Digital Drawing Proportion & Form/Artworks/01 - Study on the Proportions of the Head and Eyes.jpg",
+     "activity": "Digital Drawing: Proportion & Form",
+     "label": "Study on the Proportions of the Head and Eyes",
+     "bytes": 112877
+    },
+    {
+     "path": "Module 4 Week 1 - Digital Drawing Proportion & Form/Artworks/02 - Still Life with a Basket of Fruit.pdf",
+     "thumb": "thumbs/Module 4 Week 1 - Digital Drawing Proportion & Form/Artworks/02 - Still Life with a Basket of Fruit.jpg",
+     "activity": "Digital Drawing: Proportion & Form",
+     "label": "Still Life with a Basket of Fruit",
+     "bytes": 308368
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-02.html",
+   "heading": "Module 4 Week 2",
+   "title": "Exaggeration & Character Design",
+   "folder": "Module 4 Week 2 - Exaggeration & Character Design",
+   "combined": {
+    "path": "Module 4 Week 2 - Exaggeration & Character Design/Module 4 Week 2 - all cards.pdf",
+    "bytes": 1852957
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 2 - Exaggeration & Character Design/Artworks/01 - Five Grotesque Heads.pdf",
+     "thumb": "thumbs/Module 4 Week 2 - Exaggeration & Character Design/Artworks/01 - Five Grotesque Heads.jpg",
+     "activity": "Exaggeration & Character Design",
+     "label": "Five Grotesque Heads",
+     "bytes": 184984
+    },
+    {
+     "path": "Module 4 Week 2 - Exaggeration & Character Design/Artworks/02 - Robert Macaire, Shareholder.pdf",
+     "thumb": "thumbs/Module 4 Week 2 - Exaggeration & Character Design/Artworks/02 - Robert Macaire, Shareholder.jpg",
+     "activity": "Exaggeration & Character Design",
+     "label": "Robert Macaire, Shareholder",
+     "bytes": 874840
+    },
+    {
+     "path": "Module 4 Week 2 - Exaggeration & Character Design/Artworks/03 - A Fantastic Painter.pdf",
+     "thumb": "thumbs/Module 4 Week 2 - Exaggeration & Character Design/Artworks/03 - A Fantastic Painter.jpg",
+     "activity": "Exaggeration & Character Design",
+     "label": "A Fantastic Painter",
+     "bytes": 825922
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-03.html",
+   "heading": "Module 4 Week 3",
+   "title": "Mosaic Art",
+   "folder": "Module 4 Week 3 - Mosaic Art",
+   "combined": {
+    "path": "Module 4 Week 3 - Mosaic Art/Module 4 Week 3 - all cards.pdf",
+    "bytes": 1365226
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 3 - Mosaic Art/Artworks/01 - The Alexander Mosaic.pdf",
+     "thumb": "thumbs/Module 4 Week 3 - Mosaic Art/Artworks/01 - The Alexander Mosaic.jpg",
+     "activity": "Mosaic Art",
+     "label": "The Alexander Mosaic",
+     "bytes": 452358
+    },
+    {
+     "path": "Module 4 Week 3 - Mosaic Art/Artworks/02 - Emperor Justinian and his court.pdf",
+     "thumb": "thumbs/Module 4 Week 3 - Mosaic Art/Artworks/02 - Emperor Justinian and his court.jpg",
+     "activity": "Mosaic Art",
+     "label": "Emperor Justinian and his court",
+     "bytes": 474176
+    },
+    {
+     "path": "Module 4 Week 3 - Mosaic Art/Artworks/03 - The Desis mosaic.pdf",
+     "thumb": "thumbs/Module 4 Week 3 - Mosaic Art/Artworks/03 - The Desis mosaic.jpg",
+     "activity": "Mosaic Art",
+     "label": "The Deësis mosaic",
+     "bytes": 467737
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-04.html",
+   "heading": "Module 4 Week 4",
+   "title": "Intro to Animation: Frames & Unity",
+   "folder": "Module 4 Week 4 - Intro to Animation Frames & Unity",
+   "combined": {
+    "path": "Module 4 Week 4 - Intro to Animation Frames & Unity/Module 4 Week 4 - all cards.pdf",
+    "bytes": 807668
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 4 - Intro to Animation Frames & Unity/Artworks/01 - The Horse in Motion.pdf",
+     "thumb": "thumbs/Module 4 Week 4 - Intro to Animation Frames & Unity/Artworks/01 - The Horse in Motion.jpg",
+     "activity": "Intro to Animation: Frames & Unity",
+     "label": "The Horse in Motion",
+     "bytes": 327421
+    },
+    {
+     "path": "Module 4 Week 4 - Intro to Animation Frames & Unity/Artworks/02 - Stroboscopic Disc No. X.pdf",
+     "thumb": "thumbs/Module 4 Week 4 - Intro to Animation Frames & Unity/Artworks/02 - Stroboscopic Disc No. X.jpg",
+     "activity": "Intro to Animation: Frames & Unity",
+     "label": "Stroboscopic Disc No. X",
+     "bytes": 496496
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-05.html",
+   "heading": "Module 4 Week 5",
+   "title": "Timing & the Loop",
+   "folder": "Module 4 Week 5 - Timing & the Loop",
+   "combined": {
+    "path": "Module 4 Week 5 - Timing & the Loop/Module 4 Week 5 - all cards.pdf",
+    "bytes": 508103
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 5 - Timing & the Loop/Artworks/01 - Dog Catching a Ball.pdf",
+     "thumb": "thumbs/Module 4 Week 5 - Timing & the Loop/Artworks/01 - Dog Catching a Ball.jpg",
+     "activity": "Timing & the Loop",
+     "label": "Dog Catching a Ball",
+     "bytes": 86307
+    },
+    {
+     "path": "Module 4 Week 5 - Timing & the Loop/Artworks/02 - Gertie the Dinosaur.pdf",
+     "thumb": "thumbs/Module 4 Week 5 - Timing & the Loop/Artworks/02 - Gertie the Dinosaur.jpg",
+     "activity": "Timing & the Loop",
+     "label": "Gertie the Dinosaur",
+     "bytes": 127600
+    },
+    {
+     "path": "Module 4 Week 5 - Timing & the Loop/Artworks/03 - Buffalo Galloping.pdf",
+     "thumb": "thumbs/Module 4 Week 5 - Timing & the Loop/Artworks/03 - Buffalo Galloping.jpg",
+     "activity": "Timing & the Loop",
+     "label": "Buffalo Galloping",
+     "bytes": 325364
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-06.html",
+   "heading": "Module 4 Week 6",
+   "title": "Pixel Art & Sprites",
+   "folder": "Module 4 Week 6 - Pixel Art & Sprites",
+   "combined": {
+    "path": "Module 4 Week 6 - Pixel Art & Sprites/Module 4 Week 6 - all cards.pdf",
+    "bytes": 1599646
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 6 - Pixel Art & Sprites/Artworks/01 - Catherine Cassady.pdf",
+     "thumb": "thumbs/Module 4 Week 6 - Pixel Art & Sprites/Artworks/01 - Catherine Cassady.jpg",
+     "activity": "Pixel Art & Sprites",
+     "label": "Catherine Cassady",
+     "bytes": 769432
+    },
+    {
+     "path": "Module 4 Week 6 - Pixel Art & Sprites/Artworks/02 - Jane Rogers.pdf",
+     "thumb": "thumbs/Module 4 Week 6 - Pixel Art & Sprites/Artworks/02 - Jane Rogers.jpg",
+     "activity": "Pixel Art & Sprites",
+     "label": "Jane Rogers",
+     "bytes": 845567
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-07.html",
+   "heading": "Module 4 Week 7",
+   "title": "Critique & Revision",
+   "folder": "Module 4 Week 7 - Critique & Revision",
+   "combined": {
+    "path": "Module 4 Week 7 - Critique & Revision/Module 4 Week 7 - all cards.pdf",
+    "bytes": 865843
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 7 - Critique & Revision/Artworks/01 - Study for A Sunday on La Grande Jatte, 1884.pdf",
+     "thumb": "thumbs/Module 4 Week 7 - Critique & Revision/Artworks/01 - Study for A Sunday on La Grande Jatte, 1884.jpg",
+     "activity": "Critique & Revision",
+     "label": "Study for “A Sunday on La Grande Jatte,” 1884",
+     "bytes": 445006
+    },
+    {
+     "path": "Module 4 Week 7 - Critique & Revision/Artworks/02 - A Sunday on La Grande Jatte.pdf",
+     "thumb": "thumbs/Module 4 Week 7 - Critique & Revision/Artworks/02 - A Sunday on La Grande Jatte.jpg",
+     "activity": "Critique & Revision",
+     "label": "A Sunday on La Grande Jatte",
+     "bytes": 438119
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-08.html",
+   "heading": "Module 4 Week 8",
+   "title": "Final Project: Your Choice, Your Best Work",
+   "folder": "Module 4 Week 8 - Final Project Your Choice, Your Best Work",
+   "combined": {
+    "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Module 4 Week 8 - all cards.pdf",
+    "bytes": 2168469
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/01 - The Tetons and the Snake River.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/01 - The Tetons and the Snake River.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "The Tetons and the Snake River",
+     "bytes": 317380
+    },
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/02 - Lady Filmer.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/02 - Lady Filmer.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "Lady Filmer",
+     "bytes": 114882
+    },
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/03 - Moulin Rouge La Goulue.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/03 - Moulin Rouge La Goulue.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "Moulin Rouge: La Goulue",
+     "bytes": 926169
+    },
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/04 - Study on the Proportions of the Head and Eyes.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/04 - Study on the Proportions of the Head and Eyes.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "Study on the Proportions of the Head and Eyes",
+     "bytes": 113020
+    },
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/05 - The Alexander Mosaic.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/05 - The Alexander Mosaic.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "The Alexander Mosaic",
+     "bytes": 453257
+    },
+    {
+     "path": "Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/06 - The Horse in Motion.pdf",
+     "thumb": "thumbs/Module 4 Week 8 - Final Project Your Choice, Your Best Work/Artworks/06 - The Horse in Motion.jpg",
+     "activity": "Final Project: Your Choice, Your Best Work",
+     "label": "The Horse in Motion",
+     "bytes": 327248
+    }
+   ]
+  },
+  {
+   "page": "s2-m4-week-09.html",
+   "heading": "Module 4 Week 9",
+   "title": "Building Your Final Portfolio",
+   "folder": "Module 4 Week 9 - Building Your Final Portfolio",
+   "combined": {
+    "path": "Module 4 Week 9 - Building Your Final Portfolio/Module 4 Week 9 - all cards.pdf",
+    "bytes": 313419
+   },
+   "files": [
+    {
+     "path": "Module 4 Week 9 - Building Your Final Portfolio/Artworks/01 - The Gallery of Cornelis van der Geest.pdf",
+     "thumb": "thumbs/Module 4 Week 9 - Building Your Final Portfolio/Artworks/01 - The Gallery of Cornelis van der Geest.jpg",
+     "activity": "Building Your Final Portfolio",
+     "label": "The Gallery of Cornelis van der Geest",
+     "bytes": 313419
     }
    ]
   }
